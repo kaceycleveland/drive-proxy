@@ -1,0 +1,7 @@
+{
+  "name": "drive-proxy",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.12" },
+  "scripts": { "start": "node server.js", "test": "node --test" }
+}
